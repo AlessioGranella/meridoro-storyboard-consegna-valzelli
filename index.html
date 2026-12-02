@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Meridoro · Storyboard video consegna gratuita Valzelli</title>
+<style>
+@font-face{font-family:"Fredoka";src:url("assets/fonts/fredoka-latin.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Roboto Flex";src:url("assets/fonts/robotoflex-latin.woff2") format("woff2");font-weight:100 1000;font-display:swap}
+:root{--pa-campagna:#004928;--pa-foglia:#95C11F;--pa-oro:#D7B46A;--pa-sabbia:#FFF7F1;--pa-bianco:#FFFFFF;--pa-ferro:#535A60;--pa-argento:#B6C0C6;--pa-notte:#000E1E;
+  --title:"Fredoka",system-ui,sans-serif;--text:"Roboto Flex",-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --pa-radius-m:16px;--pa-radius-l:24px;--pa-radius-pill:999px;--max:1440px;--pad:40px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--pa-sabbia);color:var(--pa-notte);font-family:var(--text);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+@media (max-width:720px){:root{--pad:16px}}
+.masthead{background:var(--pa-campagna);color:var(--pa-sabbia);padding:64px 0 56px}
+.masthead .wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}
+@media (max-width:900px){.masthead .wrap{grid-template-columns:1fr}}
+.masthead .txt{display:flex;flex-direction:column;gap:24px}
+.lockup{display:inline-grid;justify-items:center;gap:12px;width:fit-content}
+.lockup .b{width:220px;height:auto;display:block}.lockup .e{width:44px;height:auto;display:block}
+.eyebrow{width:fit-content;font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;padding:4px 12px;border-radius:var(--pa-radius-pill);background:rgba(255,255,255,.14)}
+h1{font-family:var(--title);font-weight:500;font-size:clamp(34px,4.4vw,60px);line-height:1.1;max-width:18ch}
+.sub{font-size:17px;max-width:62ch;opacity:.88}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.meta div{background:rgba(255,247,241,.08);border-radius:var(--pa-radius-m);padding:16px 18px}
+.meta dt{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--pa-oro);margin-bottom:6px}
+.meta dd{font-size:15px;line-height:1.35}
+.final video{width:100%;aspect-ratio:9/16;border-radius:var(--pa-radius-l);background:var(--pa-notte);display:block}
+.final p{font-size:13px;opacity:.8;margin-top:10px}
+section{padding:48px 0 0}
+.sec-h{font-family:var(--title);font-weight:500;font-size:28px;color:var(--pa-campagna);margin-bottom:24px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--pa-bianco);border-radius:var(--pa-radius-m);padding:24px}
+.card h3{font-family:var(--title);font-weight:500;font-size:19px;color:var(--pa-campagna);margin-bottom:6px}
+.card p{font-size:15px}
+
+/* barra commenti */
+.toolbar{position:sticky;top:0;z-index:5;background:var(--pa-campagna);color:var(--pa-sabbia);margin-top:48px;padding:12px 0}
+.toolbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.toolbar .label{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--pa-oro)}
+.toolbar .who{display:flex;align-items:center;gap:10px;font-size:14px}
+.toolbar input{font:inherit;font-size:15px;padding:8px 14px;border-radius:var(--pa-radius-pill);border:0;background:var(--pa-sabbia);color:var(--pa-notte);min-width:220px}
+.toolbar button{font-family:var(--text);font-size:14px;font-weight:600;padding:9px 18px;border-radius:var(--pa-radius-pill);border:2px solid var(--pa-sabbia);background:transparent;color:var(--pa-sabbia);cursor:pointer}
+.toolbar button.pdf-all{background:var(--pa-oro);border-color:var(--pa-oro);color:var(--pa-notte)}
+.toolbar button:hover{filter:brightness(1.08)}
+.toolbar button:focus-visible,.toolbar input:focus-visible{outline:3px solid var(--pa-oro);outline-offset:2px}
+.copied{font-size:14px;color:var(--pa-oro)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:56px 32px}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+.beat{display:grid;grid-template-columns:180px minmax(0,1fr);gap:20px;align-items:start}
+.frame{position:relative;aspect-ratio:9/16;border:0;padding:0;border-radius:var(--pa-radius-m);overflow:hidden;background:var(--pa-notte);cursor:pointer;display:block;width:100%}
+.frame video,.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame:focus-visible{outline:3px solid var(--pa-oro);outline-offset:3px}
+.tc{position:absolute;left:8px;top:8px;font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--pa-sabbia);background:rgba(0,14,30,.6);padding:3px 8px;border-radius:var(--pa-radius-pill)}
+.play{position:absolute;inset:0;display:grid;place-items:center;font-size:34px;color:var(--pa-sabbia);text-shadow:0 2px 12px rgba(0,14,30,.6);transition:opacity .2s}
+.frame.on .play{opacity:0}
+.idx{font-family:var(--title);font-weight:500;font-size:20px;color:var(--pa-campagna);margin-bottom:12px}
+.info dl{display:flex;flex-direction:column;gap:10px}
+.info dt{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--pa-ferro)}
+.info dd{font-size:14.5px;line-height:1.45}
+.info dd.vo{font-family:var(--title);font-size:17px;line-height:1.35;color:var(--pa-campagna)}
+.cmt{grid-column:1 / -1;display:flex;flex-direction:column;gap:6px}
+.cmt label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--pa-ferro)}
+.cmt textarea{font:inherit;font-size:15px;min-height:84px;padding:12px 14px;border-radius:var(--pa-radius-m);border:1.5px solid var(--pa-argento);background:var(--pa-bianco);color:var(--pa-notte);resize:vertical}
+.cmt textarea:focus-visible{outline:3px solid var(--pa-oro);outline-offset:1px;border-color:var(--pa-campagna)}
+.cmt .saved{font-size:12px;color:var(--pa-ferro);min-height:1em}
+.copy-out{position:fixed;inset:10% 10%;z-index:20;background:var(--pa-bianco);border-radius:var(--pa-radius-l);padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 20px 60px rgba(0,14,30,.3)}
+.copy-out textarea{flex:1;font:inherit;padding:12px}
+.copy-out button{align-self:flex-end;font:inherit;font-weight:600;padding:8px 18px;border-radius:var(--pa-radius-pill);border:0;background:var(--pa-campagna);color:var(--pa-sabbia);cursor:pointer}
+.pdf-head,.pdf-note,.pdf-poster{display:none}
+footer{margin-top:80px;padding:32px 0;border-top:1px solid rgba(0,73,40,.18);font-size:13px;color:var(--pa-ferro)}
+
+/* PDF dei commenti: una pagina per ogni scena commentata */
+@page{size:A4 landscape;margin:14mm}
+@media print{
+  body.print-one > *:not(main){display:none !important}
+  body.print-one main section:not(.scene-sec){display:none !important}
+  body.print-one .scene-sec .sec-h{display:none}
+  body.print-one .beat:not(.printing){display:none !important}
+  body.print-one .grid{display:block}
+  body.print-one .beat.printing{break-before:page;grid-template-columns:62mm minmax(0,1fr);gap:8mm;margin:0}
+  body.print-one .beat.printing.pdf-first{break-before:auto}
+  body.print-one .beat video,body.print-one .play,body.print-one .cmt{display:none !important}
+  body.print-one .pdf-poster{display:block}
+  body.print-one .pdf-head{display:flex;justify-content:space-between;grid-column:1 / -1;font-size:10pt;color:var(--pa-ferro);border-bottom:1px solid var(--pa-argento);padding-bottom:3mm}
+  body.print-one .pdf-note{display:block;grid-column:1 / -1;border-left:4px solid var(--pa-oro);padding:3mm 5mm;background:#FBF5E9}
+  body.print-one .pdf-note p:first-child{font-size:9pt;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--pa-ferro)}
+  body.print-one .pdf-note p:last-child{font-size:12pt;white-space:pre-wrap}
+  body.print-one .frame{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .toolbar{display:none}
+}
+</style></head>
+<body>
+<header class="masthead"><div class="wrap">
+  <div class="txt">
+    <span class="lockup"><img class="b" src="assets/loghi/meridoro-bianco.png" alt="Meridoro"><img class="e" src="assets/loghi/produttori-arborea-bianco.png" alt="Produttori Arborea"></span>
+    <p class="eyebrow">Storyboard · Video social 9:16 · Bozza 1 · 2 dicembre 2026</p>
+    <h1>Consegna gratuita per i soci con il veicolo Valzelli</h1>
+    <p class="sub">Cristina presenta l’offerta per i soci, le riprese mostrano il veicolo elettrico e lo scarico con il nastro trasportatore, Cristina chiude invitando a prenotare. Testo e riprese seguono lo script.</p>
+    <dl class="meta">
+      <div><dt>Durata</dt><dd>0:56</dd></div>
+      <div><dt>Formato</dt><dd>Verticale 9:16 · 1080×1920</dd></div>
+      <div><dt>Scene</dt><dd>4 + chiusura</dd></div>
+      <div><dt>Voce</dt><dd>Cristina, dai vocali WhatsApp, in sincrono con il labiale</dd></div>
+      <div><dt>Sottotitoli</dt><dd>Impressi, Roboto Flex</dd></div>
+      <div><dt>Canali</dt><dd>Reels, storie, WhatsApp</dd></div>
+    </dl>
+  </div>
+  <div class="final">
+    <video src="assets/final/Meridoro_Consegna_Valzelli_9x16.mp4" poster="assets/final/poster.jpg" controls playsinline preload="none" aria-label="Video montato, verticale"></video>
+    <p>Il video montato, con voce e musica.</p>
+  </div>
+</div></header>
+
+<main>
+<section><div class="wrap">
+  <div class="cols">
+    <div class="card"><h3>Il labiale</h3><p>I vocali WhatsApp di Cristina sono la stessa ripresa delle clip girate davanti al veicolo, registrata da un secondo telefono vicino. Abbiamo misurato lo scarto confrontando i due audio (0,80 s nella prima clip, 1,145 s nella seconda, costante dall’inizio alla fine) e rimesso il vocale a tempo: voce e labbra coincidono entro un fotogramma, senza rallentare né deformare né la voce né l’immagine.</p></div>
+    <div class="card"><h3>Il racconto</h3><p>Il testo è quello che Cristina dice nei vocali, uguale allo script. Nei blocchi centrali i tagli cadono sulle frasi: il nastro su «nastro trasportatore», lo scarico a terra su «non è necessario ribaltare il cassone», le misure in grande quando la voce le dice.</p></div>
+    <div class="card"><h3>Marchio e grafica</h3><p>Marchio Meridoro con l’endorser Produttori Arborea (rapporto 1:5) fisso in basso, sottotitoli sopra il marchio. Chiusura nello stile dei social Meridoro: fondo campagna, titolo Fredoka maiuscolo in alto a sinistra, marchio in piede.</p></div>
+  </div>
+</div></section>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="label">Commenti</span>
+    <label class="who">Il tuo nome <input type="text" id="whoName" autocomplete="name" placeholder="per firmare i commenti"></label>
+    <button type="button" class="pdf-all" id="pdfAll">Scarica PDF dei commenti</button>
+    <button type="button" id="copyAll">Copia il testo</button>
+    <span class="copied" id="copied" aria-live="polite"></span>
+  </div>
+</div>
+
+<section class="scene-sec"><div class="wrap">
+  <h2 class="sec-h">Le scene</h2>
+  <div class="grid" id="grid">
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: L’offerta per i soci">
+        <video src="assets/clips/sc1.mp4" poster="assets/clips/sc1.jpg" playsinline preload="none"></video>
+        <span class="tc">0:00,0 – 0:17,3</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 01<span> · L’offerta per i soci</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Abbiamo deciso di riservare a tutti i nostri soci un’offerta davvero speciale. Da oggi fino al 31 marzo 2027 tutte le consegne effettuate con il nostro veicolo 100% elettrico dotato di allestimento Valzelli saranno completamente gratuite. Ma i vantaggi non finiscono qui.</dd></div>
+          <div><dt>A schermo</dt><dd>Sottotitoli; marchio Meridoro con l’endorser Produttori Arborea fisso in basso per tutto il video.</dd></div>
+          <div><dt>Riprese</dt><dd>IMG_9840 0:00,0–0:17,3 (Cristina in primo piano)</dd></div>
+          <div><dt>Regia</dt><dd>Cristina in primo piano davanti al veicolo Meridoro, ripresa intera senza tagli. Audio: il vocale WhatsApp di Cristina, che è la stessa ripresa registrata da un secondo telefono, rimesso a tempo col labiale (scarto misurato 0,80 s, costante per tutta la frase).</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Lo scarico con il nastro">
+        <video src="assets/clips/sc2.mp4" poster="assets/clips/sc2.jpg" playsinline preload="none"></video>
+        <span class="tc">0:17,3 – 0:30,2</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 02<span> · Lo scarico con il nastro</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Grazie al particolare sistema di scarico con nastro trasportatore incorporato non è necessario ribaltare il cassone. Il prodotto viene scaricato direttamente a terra in meno di due minuti in modo pratico, rapido e sicuro.</dd></div>
+          <div><dt>A schermo</dt><dd>«2 minuti – meno di due minuti per lo scarico» in alto quando la voce dice «in meno di due minuti».</dd></div>
+          <div><dt>Riprese</dt><dd>Camion 0:21,8–0:24,4 (prodotto nel cassone, dall’alto) · Camion 0:24,4–0:26,0 (il nastro trasportatore) · Camion 0:26,1–0:29,5 (il veicolo scarica a terra senza ribaltare) · Video WhatsApp scarico 0:00,5–0:07,2 (scarico dal nastro nel capannone)</dd></div>
+          <div><dt>Regia</dt><dd>Riprese indicate nello script: Camion 0:22–0:28 (il prodotto nel cassone, il nastro trasportatore, il veicolo che scarica a terra senza ribaltare) e poi il video WhatsApp dello scarico nel capannone. Il nastro è rallentato appena (×1,37) per coprire la frase.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Bastano 4 metri per 3">
+        <video src="assets/clips/sc3.mp4" poster="assets/clips/sc3.jpg" playsinline preload="none"></video>
+        <span class="tc">0:30,2 – 0:43,2</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 03<span> · Bastano 4 metri per 3</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Inoltre, per effettuare lo scarico sono sufficienti 4 metri di altezza e 3 metri di larghezza. Una soluzione ideale anche per le aziende che non dispongono di grandi spazi o altezze per le normali operazioni di scarico.</dd></div>
+          <div><dt>A schermo</dt><dd>«4 m – di altezza» e poi «3 m – di larghezza» in alto, sulle misure dette dalla voce.</dd></div>
+          <div><dt>Riprese</dt><dd>Camion 0:06,1–0:09,9 (il veicolo di lato nel capannone) · Video WhatsApp scarico 0:28,0–0:33,9 (il nastro alzato, da vicino) · Camion 0:29,6–0:31,1 (azienda zootecnica dal drone) · Camion 0:31,2–0:32,9 (bovine alla mangiatoia) · Camion 0:33,0–0:37,4 (il veicolo sulla rotonda dal drone)</dd></div>
+          <div><dt>Regia</dt><dd>Il veicolo di lato nel capannone su «Inoltre…», il nastro alzato da vicino (video WhatsApp, parte finale) sulle misure. Su «aziende che non dispongono di grandi spazi» l’azienda zootecnica dal drone e le bovine alla mangiatoia; chiude sul veicolo che passa la rotonda, dal drone. Lo script non indica riprese per questo blocco: sono una proposta.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Prenota la consegna">
+        <video src="assets/clips/sc4.mp4" poster="assets/clips/sc4.jpg" playsinline preload="none"></video>
+        <span class="tc">0:43,2 – 0:52,1</span><span class="play">▶</span>
+      </button>
+      <div class="info">
+        <p class="idx">Scena 04<span> · Prenota la consegna</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">Un servizio innovativo pensato per semplificare il vostro lavoro e offrirvi un vantaggio concreto. Contattaci e prenota la tua consegna gratuita.</dd></div>
+          <div><dt>A schermo</dt><dd>Sottotitoli e marchio.</dd></div>
+          <div><dt>Riprese</dt><dd>IMG_9842 0:00,0–0:08,9 (Cristina in primo piano)</dd></div>
+          <div><dt>Regia</dt><dd>Cristina in primo piano, seconda clip, intera. Il vocale è di nuovo la stessa ripresa: scarto 1,145 s, costante.</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="beat">
+      <button class="frame" aria-label="Riproduci: Prenota la consegna">
+        <img src="assets/clips/end.jpg" alt="">
+        <span class="tc">0:52,1 – 0:55,7</span>
+      </button>
+      <div class="info">
+        <p class="idx">Chiusura<span> · Prenota la consegna</span></p>
+        <dl>
+          <div><dt>Voce</dt><dd class="vo">—</dd></div>
+          <div><dt>A schermo</dt><dd>Fondo campagna. In alto a sinistra, in Fredoka maiuscolo: «Prenota la tua consegna gratuita»; sotto, in oro: «Offerta riservata ai soci fino al 31 marzo 2027». In piede il marchio Meridoro con l’endorser Produttori Arborea.</dd></div>
+          
+          <div><dt>Regia</dt><dd>Stacco dall’ultima inquadratura di Cristina al fondo campagna; la musica chiude con il suo finale.</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="sec-h">Punti da confermare</h2>
+  <div class="cols">
+    <div class="card"><h3>Come si prenota</h3><p>Cristina dice «Contattaci e prenota la tua consegna gratuita», ma nel video non c’è un recapito. Se ci date il numero o il canale per prenotare, lo mettiamo nella chiusura.</p></div>
+    <div class="card"><h3>Riprese del terzo blocco</h3><p>Per «Inoltre, per effettuare lo scarico sono sufficienti quattro metri…» lo script non indica riprese: abbiamo usato il veicolo nel capannone, il nastro alzato, un’azienda zootecnica dal drone, le bovine e il veicolo sulla rotonda, tutte dal video Camion e dal video WhatsApp.</p></div>
+    <div class="card"><h3>Qualità del video WhatsApp</h3><p>Il video dello scarico è arrivato via WhatsApp a bassa risoluzione (576×1024): in verticale a tutto schermo è più morbido delle altre riprese. Se c’è l’originale dal telefono, lo sostituiamo.</p></div>
+    <div class="card"><h3>Marchio sulle scene di Cristina</h3><p>Il marchio in basso resta anche quando Cristina parla davanti al veicolo, che ha già il marchio Meridoro grande. Si può togliere in quelle due scene.</p></div>
+    <div class="card"><h3>Musica</h3><p>Sotto la voce c’è, molto bassa, la musica del video corporate Produttori Arborea. Si può cambiare o togliere.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Storyboard Meridoro · Consegna gratuita per i soci con il veicolo Valzelli · Riprese e vocali forniti dalla cooperativa · Marchi e caratteri dal design system Produttori Arborea</div></footer>
+<script>
+(function(){
+  /* riproduzione: una scena alla volta */
+  document.querySelectorAll('.frame').forEach(function(f){
+    var v = f.querySelector('video'); if (!v) return;
+    f.addEventListener('click', function(){
+      document.querySelectorAll('.frame video').forEach(function(o){ if (o !== v) { o.pause(); o.closest('.frame').classList.remove('on'); } });
+      if (v.paused) { v.currentTime = 0; v.play(); f.classList.add('on'); } else { v.pause(); f.classList.remove('on'); }
+    });
+    v.addEventListener('ended', function(){ f.classList.remove('on'); });
+  });
+
+  /* commenti: uno per scena, salvati nel browser di chi scrive; «Scarica PDF» li raccoglie tutti */
+  var store = {
+    get: function(k){ try { return localStorage.getItem(k) || ''; } catch(e){ return ''; } },
+    set: function(k, v){ try { localStorage.setItem(k, v); return true; } catch(e){ return false; } }
+  };
+  var PFX = 'meridoro-consegna-valzelli:';
+  var who = document.getElementById('whoName');
+  who.value = store.get(PFX + 'nome');
+  who.addEventListener('input', function(){ store.set(PFX + 'nome', who.value.trim()); });
+  var today = function(){ return new Date().toLocaleDateString('it-IT', {day:'numeric', month:'long', year:'numeric'}); };
+  var beats = Array.prototype.slice.call(document.querySelectorAll('.beat'));
+  var sceneTitle = function(beat){ return beat.querySelector('.idx').textContent.trim(); };
+  beats.forEach(function(beat, i){
+    var short = beat.querySelector('.idx').firstChild.textContent.trim();
+    var key = PFX + 'scena-' + i, id = 'cmt-' + i;
+    var box = document.createElement('div'); box.className = 'cmt';
+    box.innerHTML = '<label for="' + id + '">Commento · ' + short + '</label>' +
+      '<textarea id="' + id + '" placeholder="Scrivi qui cosa cambiare in questa scena"></textarea>' +
+      '<span class="saved" aria-live="polite"></span>';
+    beat.appendChild(box);
+    var ta = box.querySelector('textarea'), saved = box.querySelector('.saved');
+    ta.value = store.get(key);
+    if (ta.value) saved.textContent = 'Salvato in questo browser';
+    ta.addEventListener('input', function(){
+      saved.textContent = store.set(key, ta.value) ? 'Salvato in questo browser' : 'Non salvato: scarica il PDF prima di chiudere';
+    });
+  });
+  var commented = function(){ return beats.filter(function(b){ return b.querySelector('.cmt textarea').value.trim(); }); };
+  var copied = document.getElementById('copied');
+
+  document.getElementById('pdfAll').addEventListener('click', function(){
+    var list = commented();
+    if (!list.length){ copied.textContent = 'Nessun commento da scaricare'; return; }
+    var name = who.value.trim(), added = [], waits = [];
+    list.forEach(function(beat, n){
+      var f = beat.querySelector('.frame'), v = f.querySelector('video');
+      if (v){ v.pause(); f.classList.remove('on'); }
+      var head = document.createElement('div'); head.className = 'pdf-head';
+      head.innerHTML = '<span></span><span><b></b></span>';
+      head.firstChild.textContent = 'Storyboard Meridoro · Consegna Valzelli · commenti' + (name ? ' di ' + name : '') + ' · ' + today();
+      head.querySelector('b').textContent = sceneTitle(beat) + ' · ' + (n + 1) + '/' + list.length;
+      var note = document.createElement('div'); note.className = 'pdf-note';
+      note.innerHTML = '<p>Commento</p><p></p>';
+      note.lastChild.textContent = beat.querySelector('.cmt textarea').value.trim();
+      beat.insertBefore(head, beat.firstChild); beat.appendChild(note);
+      added.push(head, note);
+      if (v){  // il video non si stampa: al suo posto il fotogramma
+        var img = document.createElement('img'); img.className = 'pdf-poster'; img.alt = '';
+        img.src = v.getAttribute('poster'); v.parentNode.insertBefore(img, v.nextSibling);
+        added.push(img); if (img.decode) waits.push(img.decode().catch(function(){}));
+      }
+      beat.classList.add('printing'); if (n === 0) beat.classList.add('pdf-first');
+    });
+    var oldTitle = document.title;
+    document.title = 'Meridoro-consegna-valzelli-commenti' + (name ? '-' + name.replace(/\s+/g, '-') : '');
+    document.body.classList.add('print-one');
+    var done = function(){
+      window.removeEventListener('afterprint', done);
+      document.body.classList.remove('print-one');
+      list.forEach(function(b){ b.classList.remove('printing', 'pdf-first'); });
+      added.forEach(function(x){ x.remove(); });
+      document.title = oldTitle;
+    };
+    window.addEventListener('afterprint', done);
+    Promise.all(waits).then(function(){ window.print(); });
+  });
+
+  document.getElementById('copyAll').addEventListener('click', function(){
+    var name = who.value.trim(), parts = commented().map(function(b){
+      return sceneTitle(b) + '\n' + b.querySelector('.cmt textarea').value.trim();
+    });
+    if (!parts.length){ copied.textContent = 'Nessun commento da copiare'; return; }
+    var text = 'Storyboard Meridoro · Consegna Valzelli · commenti' + (name ? ' di ' + name : '') + ' · ' + today() +
+      '\n' + location.href.split('#')[0] + '\n\n' + parts.join('\n\n');
+    var fallback = function(){
+      var old = document.querySelector('.copy-out'); if (old) old.remove();
+      var p = document.createElement('div'); p.className = 'copy-out';
+      p.innerHTML = '<textarea readonly aria-label="Testo dei commenti"></textarea><button type="button">Chiudi</button>';
+      p.querySelector('textarea').value = text;
+      p.querySelector('button').addEventListener('click', function(){ p.remove(); });
+      document.body.appendChild(p); p.querySelector('textarea').select();
+      copied.textContent = 'Seleziona e copia il testo';
+    };
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(function(){
+        copied.textContent = parts.length + (parts.length === 1 ? ' commento copiato' : ' commenti copiati');
+      }, fallback);
+    } else fallback();
+  });
+})();
+</script>
+</body></html>
