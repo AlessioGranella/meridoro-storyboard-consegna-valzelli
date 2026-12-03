@@ -13,7 +13,7 @@ body{background:var(--pa-sabbia);color:var(--pa-notte);font-family:var(--text);f
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 @media (max-width:720px){:root{--pad:16px}}
 .masthead{background:var(--pa-campagna);color:var(--pa-sabbia);padding:64px 0 56px}
-.masthead .wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}
+.masthead .wrap{display:grid;grid-template-columns:minmax(0,1fr) 560px;gap:48px;align-items:start}
 @media (max-width:900px){.masthead .wrap{grid-template-columns:1fr}}
 .masthead .txt{display:flex;flex-direction:column;gap:24px}
 .lockup{display:inline-grid;justify-items:center;gap:12px;width:fit-content}
@@ -90,6 +90,10 @@ footer{margin-top:80px;padding:32px 0;border-top:1px solid rgba(0,73,40,.18);fon
   body.print-one .frame{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .toolbar{display:none}
 }
+
+.finals{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.final p strong{font-weight:600;opacity:1}
+@media (max-width:600px){.finals{grid-template-columns:1fr}}
 </style></head>
 <body>
 <header class="masthead"><div class="wrap">
@@ -97,7 +101,7 @@ footer{margin-top:80px;padding:32px 0;border-top:1px solid rgba(0,73,40,.18);fon
     <span class="lockup"><img class="b" src="assets/loghi/meridoro-bianco.png" alt="Meridoro"><img class="e" src="assets/loghi/produttori-arborea-bianco.png" alt="Produttori Arborea"></span>
     <p class="eyebrow">Storyboard · Video social 9:16 · Bozza 3 · 3 dicembre 2026</p>
     <h1>Consegna gratuita per i soci con il veicolo Valzelli</h1>
-    <p class="sub">Cristina presenta l’offerta per i soci, le riprese mostrano il veicolo elettrico e lo scarico con il nastro trasportatore, Cristina chiude invitando a prenotare. Testo e riprese seguono lo script.</p>
+    <p class="sub">Due versioni a confronto: la B si apre con il logo Meridoro su fondo campagna (1,8 s, con lo stesso «pin» della chiusura), poi il montaggio è identico. Cristina presenta l’offerta per i soci, le riprese mostrano il veicolo elettrico e lo scarico con il nastro trasportatore, Cristina chiude invitando a prenotare. Testo e riprese seguono lo script.</p>
     <dl class="meta">
       <div><dt>Durata</dt><dd>0:56</dd></div>
       <div><dt>Formato</dt><dd>Verticale 9:16 · 1080×1920</dd></div>
@@ -107,9 +111,15 @@ footer{margin-top:80px;padding:32px 0;border-top:1px solid rgba(0,73,40,.18);fon
       <div><dt>Canali</dt><dd>Reels, storie, WhatsApp</dd></div>
     </dl>
   </div>
-  <div class="final">
-    <video src="assets/final/Meridoro_Consegna_Valzelli_9x16.mp4" poster="assets/final/poster.jpg" controls playsinline preload="none" aria-label="Video montato, verticale"></video>
-    <p>Il video montato, con voce e musica.</p>
+  <div class="finals">
+    <div class="final">
+      <video src="assets/final/Meridoro_Consegna_Valzelli_9x16.mp4" poster="assets/final/poster.jpg" controls playsinline preload="none" aria-label="Versione A, video montato verticale"></video>
+      <p><strong>Versione A</strong> · si apre su Cristina · 0:56</p>
+    </div>
+    <div class="final">
+      <video src="assets/final/Meridoro_Consegna_Valzelli_9x16_logo-inizio.mp4" poster="assets/final/poster_logo-inizio.jpg" controls playsinline preload="none" aria-label="Versione B, con logo Meridoro all’inizio"></video>
+      <p><strong>Versione B</strong> · si apre con il logo Meridoro · 0:57</p>
+    </div>
   </div>
 </div></header>
 
